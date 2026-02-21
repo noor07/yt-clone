@@ -23,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu,search,video_call,account_circle,dashboard,analytics,video_library,help,feedback,settings,lightbulb,cloud_upload,arrow_upward,podcasts,forum,subtitles,copyright,monetization_on,magic_button,library_music" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
       </head>
       <body className={`${roboto.variable} ${roboto.className} antialiased h-screen w-screen overflow-hidden flex flex-col bg-yt-bg text-yt-text`}>
         <Header />

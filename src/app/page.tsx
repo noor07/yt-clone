@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -90,14 +91,14 @@ export default function Home() {
               <h2 className="text-[18px] font-medium text-yt-text mb-4">Creator Insider</h2>
 
               <div className="h-[108px] bg-[#121212] mb-4 relative flex items-center justify-center border border-yt-border rounded overflow-hidden">
-                <div className="absolute inset-0 bg-[#0f0f0f] flex items-center justify-center">
-                  <div className="text-center">
-                    <span className="text-white font-bold text-xl drop-shadow-lg block">THIS WEEK AT</span>
-                    <span className="text-white font-bold text-xl drop-shadow-lg block">YOUTUBE</span>
-                  </div>
-                  <div className="absolute top-2 right-2 bg-white rounded-md px-1.5 py-0.5 text-[10px] text-black font-bold">
-                    CREATOR <br /> INSIDER <span className="text-blue-600">*</span>
-                  </div>
+                <Image
+                  src="/creator_insider.png"
+                  alt="Creator Insider: This Week at YouTube"
+                  fill
+                  className="object-cover"
+                />
+                <div className="absolute top-2 right-2 bg-white rounded-md px-1.5 py-0.5 text-[10px] text-black font-bold flex gap-0.5">
+                  CREATOR <br /> INSIDER <span className="text-blue-600 text-[12px] leading-none mt-[-2px] mx-[1px] font-black">*</span>
                 </div>
               </div>
 
